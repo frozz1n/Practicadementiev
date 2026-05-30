@@ -1,0 +1,52 @@
+[
+  {
+    "id": "a1111111-1111-1111-1111-111111111111",
+    "customerName": "\u0418\u0432\u0430\u043D\u043E\u0432 \u0418\u0432\u0430\u043D",
+    "customerPhone": "\u002B7 900 111-22-33",
+    "itemsDescription": "\u041A\u0440\u043E\u0441\u0441\u043E\u0432\u043A\u0438 x1, \u041D\u043E\u0441\u043A\u0438 x2",
+    "totalAmount": 4590,
+    "deliveryAddress": "\u0433. \u041C\u043E\u0441\u043A\u0432\u0430, \u0443\u043B. \u041B\u0435\u043D\u0438\u043D\u0430, 10",
+    "createdAt": "2026-05-26T10:00:00",
+    "status": "Confirmed"
+  },
+  {
+    "id": "b2222222-2222-2222-2222-222222222222",
+    "customerName": "\u041F\u0435\u0442\u0440\u043E\u0432\u0430 \u0410\u043D\u043D\u0430",
+    "customerPhone": "\u002B7 900 444-55-66",
+    "itemsDescription": "\u041D\u0430\u0443\u0448\u043D\u0438\u043A\u0438 Bluetooth x1",
+    "totalAmount": 2990,
+    "deliveryAddress": "\u0433. \u041A\u0430\u0437\u0430\u043D\u044C, \u043F\u0440. \u041F\u043E\u0431\u0435\u0434\u044B, 5",
+    "createdAt": "2026-05-26T11:30:00",
+    "status": "Packed"
+  },
+  {
+    "id": "c3333333-3333-3333-3333-333333333333",
+    "customerName": "\u0421\u0438\u0434\u043E\u0440\u043E\u0432 \u041F\u0451\u0442\u0440",
+    "customerPhone": "\u002B7 900 777-88-99",
+    "itemsDescription": "\u0424\u0443\u0442\u0431\u043E\u043B\u043A\u0430 x2",
+    "totalAmount": 1990,
+    "deliveryAddress": "\u0433. \u041C\u043E\u0441\u043A\u0432\u0430, \u0443\u043B. \u041C\u0438\u0440\u0430, 1",
+    "createdAt": "2026-05-26T12:15:00",
+    "status": "New"
+  },
+  {
+    "id": "f2986e27-1b09-441f-97d0-e4875d1c09d2",
+    "customerName": "\u0438\u0432\u0430\u043D",
+    "customerPhone": "\u002B7898898989893",
+    "itemsDescription": "2",
+    "totalAmount": 2,
+    "deliveryAddress": "",
+    "createdAt": "2026-05-26T23:30:28.9118577+03:00",
+    "status": "New"
+  },
+  {
+    "id": "b5a8e40e-b913-4964-992d-cfcd0bf15777",
+    "customerName": "\u0410\u043D\u0434\u0440\u0435\u0439 \u0418\u0432\u0430\u043D\u043E\u0432\u0438\u0447",
+    "customerPhone": "89829233832",
+    "itemsDescription": "2",
+    "totalAmount": 2,
+    "deliveryAddress": "\u043C\u043E\u0441\u043A\u0432\u0430",
+    "createdAt": "2026-05-26T23:39:30.0736804+03:00",
+    "status": "New"
+  }
+]

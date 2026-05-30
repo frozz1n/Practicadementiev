@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Система учёта заказов интернет-магазина</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-mark">06</span>
+        <div class="brand-text">
+          <span class="brand-label">Учебная практика</span>
+          <span class="brand-title">OrderDesk</span>
+        </div>
+      </div>
+
+      <div class="sidebar-block">
+        <p class="sidebar-heading">Проект</p>
+        <h1 class="page-title">Система учёта заказов интернет-магазина</h1>
+        <p class="page-meta">Вариант 6 · REST API · JSON</p>
+      </div>
+
+      <div class="sidebar-block student-card">
+        <p class="sidebar-heading">Исполнитель</p>
+        <p class="student-name">Дементьев Григорий Иванович</p>
+        <p class="student-group">Группа ДКИП-304ПРОГ</p>
+      </div>
+    </aside>
+
+    <div class="workspace">
+      <main>
+        <section class="panel panel-form">
+          <header class="panel-head">
+            <span class="panel-num">01</span>
+            <div>
+              <h2>Новый заказ</h2>
+              <p class="panel-desc">Заполните данные покупателя и состав заказа</p>
+            </div>
+          </header>
+
+          <div class="form-grid">
+            <label class="field">
+              <span>Имя покупателя</span>
+              <input id="customerName" placeholder="Фамилия и имя" required>
+            </label>
+            <label class="field">
+              <span>Телефон</span>
+              <input id="customerPhone" placeholder="+7 …" required>
+            </label>
+            <label class="field">
+              <span>Сумма заказа</span>
+              <input id="totalAmount" type="number" min="1" step="0.01" placeholder="0.00" required>
+            </label>
+            <label class="field">
+              <span>Адрес доставки</span>
+              <input id="deliveryAddress" placeholder="Город, улица, дом">
+            </label>
+            <label class="field field-wide">
+              <span>Состав заказа</span>
+              <textarea id="itemsDescription" placeholder="Товары и количество" required></textarea>
+            </label>
+          </div>
+
+          <footer class="panel-foot">
+            <button id="addBtn" type="button" class="btn btn-primary">Добавить заказ</button>
+            <p id="message" class="message" role="status"></p>
+          </footer>
+        </section>
+
+        <section class="panel panel-table">
+          <header class="panel-head">
+            <span class="panel-num">02</span>
+            <div>
+              <h2>Список заказов</h2>
+              <p class="panel-desc">Все записи из хранилища orders.json</p>
+            </div>
+          </header>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Покупатель</th>
+                  <th>Телефон</th>
+                  <th>Товары</th>
+                  <th>Сумма</th>
+                  <th>Статус</th>
+                  <th>Действия</th>
+                </tr>
+              </thead>
+              <tbody id="ordersBody"></tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
